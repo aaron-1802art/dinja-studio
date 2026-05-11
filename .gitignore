@@ -13,3 +13,12 @@ node_modules/
 
 # Logs
 *.log
+
+# Next.js
+.next/
+out/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
