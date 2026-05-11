@@ -270,7 +270,7 @@ export default function HomePage() {
       {/* Preloader */}
       {!preloaderHidden && (
         <div id="preloader">
-          <div className="preloader-logo">Dinja<span>.</span>Studio</div>
+          <div className="preloader-logo"><img src="/logo.png" alt="Dinja Studio" className="h-16 w-auto brightness-0 invert" /></div>
           <div className="preloader-bar">
             <div className="preloader-bar-fill" ref={preloaderFillRef}></div>
           </div>
@@ -309,8 +309,8 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 w-full text-center">
           <div className="hero-accent-line mx-auto mb-8 reveal"></div>
-          <p className="section-label text-sky-400 mb-5 reveal hero-text-shadow tracking-[0.25em]">Professional Video Production</p>
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold text-white leading-[1.02] tracking-tight mb-8 reveal hero-text-shadow hero-gradient-text">
+          <p className="section-label text-orange-400 mb-5 reveal hero-text-shadow tracking-[0.25em]">Professional Video Production</p>
+          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold text-white leading-[1.02] tracking-tight mb-8 reveal hero-text-shadow hero-gradient-text">
             We Create Videos<br />That Get Results
           </h1>
           <p className="text-base md:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto mb-12 reveal hero-text-shadow">
@@ -336,40 +336,40 @@ export default function HomePage() {
       <div className="bg-slate-50 border-y border-slate-200 overflow-hidden py-4">
         <div className="flex whitespace-nowrap animate-marquee">
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Commercial Films</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Corporate Production</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Wedding Cinematography</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Drone Videography</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Documentary Filmmaking</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Professional Photography</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Music Videos</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Event Coverage</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Commercial Films</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Corporate Production</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Wedding Cinematography</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
           <span className="text-sm text-slate-400 font-medium tracking-wide mx-8">Drone Videography</span>
-          <span className="text-sky-500">&#8226;</span>
+          <span className="text-orange-500">&#8226;</span>
         </div>
       </div>
 
       {/* About */}
-      <section id="about" className="py-24 lg:py-32">
+      <section id="about" className="py-16 md:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="reveal">
               <p className="section-label mb-4">About Us</p>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6">
-                A Studio Built on<br /><span className="text-sky-500">Passion & Precision</span>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6">
+                A Studio Built on<br /><span className="text-orange-500">Passion & Precision</span>
               </h2>
               <p className="text-slate-600 leading-relaxed text-lg mb-6">
                 Dinja Studio is a full-service video production company based in Alwar, Rajasthan. We partner with brands, couples, and businesses to create visually compelling stories that leave a lasting impact.
@@ -395,7 +395,7 @@ export default function HomePage() {
             <div className="reveal">
               <div className="relative">
                 <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=85" alt="Cinematography" className="w-full rounded-2xl shadow-2xl shadow-slate-200/50" />
-                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-sky-500 rounded-2xl -z-10 hidden lg:block"></div>
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-orange-500 rounded-2xl -z-10 hidden lg:block"></div>
                 <div className="absolute -top-6 -left-6 w-24 h-24 border-2 border-sky-200 rounded-2xl -z-10 hidden lg:block"></div>
               </div>
             </div>
@@ -404,11 +404,11 @@ export default function HomePage() {
       </section>
 
       {/* Services */}
-      <section id="services" className="py-24 lg:py-32 bg-slate-50">
+      <section id="services" className="py-16 md:py-24 lg:py-32 bg-slate-50">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <p className="section-label mb-4">What We Do</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-4">
               Complete Production<br />Services
             </h2>
             <p className="text-slate-600 text-lg">From concept to final delivery, we handle every step of the production process.</p>
@@ -426,14 +426,14 @@ export default function HomePage() {
       </section>
 
       {/* Portfolio */}
-      <section id="work" className="py-24 lg:py-32">
+      <section id="work" className="py-16 md:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16 reveal">
             <div>
               <p className="section-label mb-4">Selected Work</p>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Projects We&apos;re Proud Of</h2>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Projects We&apos;re Proud Of</h2>
             </div>
-            <a href="#contact" className="mt-4 md:mt-0 text-sky-600 font-semibold text-sm hover:text-sky-700 transition inline-flex items-center gap-2">
+            <a href="#contact" className="mt-4 md:mt-0 text-orange-600 font-semibold text-sm hover:text-orange-700 transition inline-flex items-center gap-2">
               Start Your Project <i className="fas fa-arrow-right text-xs"></i>
             </a>
           </div>
@@ -464,11 +464,11 @@ export default function HomePage() {
       </section>
 
       {/* Process */}
-      <section id="process" className="py-24 lg:py-32 bg-slate-900">
+      <section id="process" className="py-16 md:py-24 lg:py-32 bg-slate-900">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
-            <p className="section-label text-sky-400 mb-4">How We Work</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">Our Production Process</h2>
+            <p className="section-label text-orange-400 mb-4">How We Work</p>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">Our Production Process</h2>
             <p className="text-slate-400 text-lg">A proven workflow that ensures every project is delivered on time and exceeds expectations.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -479,7 +479,7 @@ export default function HomePage() {
               { step: '04', title: 'Post & Delivery', desc: 'Editing, color grading, sound design, and final delivery in your preferred format.', delay: 0.24 },
             ].map((p) => (
               <div key={p.step} className="reveal" data-delay={p.delay || 0}>
-                <div className="w-12 h-12 bg-sky-500/10 rounded-xl flex items-center justify-center text-sky-400 text-xl font-bold mb-4">{p.step}</div>
+                <div className="w-12 h-12 bg-orange-500/10 rounded-xl flex items-center justify-center text-orange-400 text-xl font-bold mb-4">{p.step}</div>
                 <h3 className="text-lg font-bold text-white mb-2">{p.title}</h3>
                 <p className="text-slate-400 text-sm leading-relaxed">{p.desc}</p>
               </div>
@@ -503,11 +503,11 @@ export default function HomePage() {
       </section>
 
       {/* Team */}
-      <section className="py-24 lg:py-32 bg-white">
+      <section className="py-16 md:py-24 lg:py-32 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <p className="section-label mb-4">The Crew</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Meet the Storytellers</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Meet the Storytellers</h2>
             <p className="text-slate-600 text-lg mt-4">Passionate creatives who bring your vision to life.</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -525,11 +525,11 @@ export default function HomePage() {
       </section>
 
       {/* Pricing */}
-      <section className="py-24 lg:py-32 bg-slate-50">
+      <section className="py-16 md:py-24 lg:py-32 bg-slate-50">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <p className="section-label mb-4">Investment</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Packages That Fit Your Vision</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Packages That Fit Your Vision</h2>
             <p className="text-slate-600 text-lg mt-4">Transparent pricing. No hidden fees. Every package includes professional color grading and sound design.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -545,7 +545,7 @@ export default function HomePage() {
               <a href="#contact" className="btn-primary w-full justify-center">Get Started</a>
             </div>
             <div className="pricing-card featured reveal" data-delay={0.08}>
-              <p className="text-sm font-semibold text-sky-600 uppercase tracking-wide mb-4">Professional</p>
+              <p className="text-sm font-semibold text-orange-600 uppercase tracking-wide mb-4">Professional</p>
               <div className="pricing-price mb-2">&#8377;55,000<span>/project</span></div>
               <p className="text-slate-500 text-sm mb-6">Our most popular choice for brands and events.</p>
               <div className="border-t border-slate-100 pt-6 mb-8">
@@ -553,7 +553,7 @@ export default function HomePage() {
                   <div key={f} className="pricing-feature"><i className="fas fa-check"></i> {f}</div>
                 ))}
               </div>
-              <a href="#contact" className="btn-primary w-full justify-center bg-sky-500 hover:bg-sky-600">Get Started</a>
+              <a href="#contact" className="btn-primary w-full justify-center bg-orange-500 hover:bg-orange-600">Get Started</a>
             </div>
             <div className="pricing-card reveal" data-delay={0.16}>
               <p className="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-4">Premium</p>
@@ -571,11 +571,11 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-24 lg:py-32 bg-white">
+      <section className="py-16 md:py-24 lg:py-32 bg-white">
         <div className="max-w-3xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <p className="section-label mb-4">FAQ</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Common Questions</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Common Questions</h2>
           </div>
           <div className="reveal">
             {faqs.map((faq, i) => (
@@ -591,17 +591,17 @@ export default function HomePage() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-24 lg:py-32 bg-slate-50">
+      <section className="py-16 md:py-24 lg:py-32 bg-slate-50">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16 reveal">
             <p className="section-label mb-4">Testimonials</p>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Words From Our Clients</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">Words From Our Clients</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {testimonials.map((t) => (
               <div key={t.name} className="testimonial-card-premium reveal" data-delay={t.delay}>
                 <span className="testimonial-quote-mark">&ldquo;</span>
-                <div className="flex text-sky-400 text-sm mb-5">
+                <div className="flex text-orange-400 text-sm mb-5">
                   {[...Array(5)].map((_, i) => (
                     <i key={i} className="fas fa-star"></i>
                   ))}
@@ -621,10 +621,10 @@ export default function HomePage() {
       </section>
 
       {/* CTA Banner */}
-      <section className="py-20 bg-sky-500">
+      <section className="py-20 bg-orange-500">
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Create Something Amazing?</h2>
-          <p className="text-sky-100 text-lg mb-8 max-w-xl mx-auto">Let&apos;s discuss your project and bring your vision to life with professional video production.</p>
+          <p className="text-orange-100 text-lg mb-8 max-w-xl mx-auto">Let&apos;s discuss your project and bring your vision to life with professional video production.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="https://wa.me/917597676766" target="_blank" className="btn-white" rel="noopener noreferrer">
               <i className="fab fa-whatsapp"></i> Chat on WhatsApp
@@ -635,32 +635,32 @@ export default function HomePage() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="py-24 lg:py-32">
+      <section id="contact" className="py-16 md:py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16">
             <div className="reveal">
               <p className="section-label mb-4">Get In Touch</p>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6">Let&apos;s Discuss Your Project</h2>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6">Let&apos;s Discuss Your Project</h2>
               <p className="text-slate-600 text-lg leading-relaxed mb-10">
                 Tell us what you need and we&apos;ll get back to you within 24 hours with a tailored proposal and quote.
               </p>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 bg-sky-50 rounded-xl flex items-center justify-center text-sky-500 flex-shrink-0"><i className="fas fa-phone-alt"></i></div>
+                  <div className="w-11 h-11 bg-orange-50 rounded-xl flex items-center justify-center text-orange-500 flex-shrink-0"><i className="fas fa-phone-alt"></i></div>
                   <div>
                     <p className="font-semibold text-slate-900 text-sm">Phone</p>
-                    <a href="tel:+917597676766" className="text-slate-600 hover:text-sky-600 transition">+91 75976 76766</a>
+                    <a href="tel:+917597676766" className="text-slate-600 hover:text-orange-600 transition">+91 75976 76766</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 bg-sky-50 rounded-xl flex items-center justify-center text-sky-500 flex-shrink-0"><i className="fas fa-envelope"></i></div>
+                  <div className="w-11 h-11 bg-orange-50 rounded-xl flex items-center justify-center text-orange-500 flex-shrink-0"><i className="fas fa-envelope"></i></div>
                   <div>
                     <p className="font-semibold text-slate-900 text-sm">Email</p>
-                    <a href="mailto:dinesh@dinja.studio" className="text-slate-600 hover:text-sky-600 transition">dinesh@dinja.studio</a>
+                    <a href="mailto:dinesh@dinja.studio" className="text-slate-600 hover:text-orange-600 transition">dinesh@dinja.studio</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-11 h-11 bg-sky-50 rounded-xl flex items-center justify-center text-sky-500 flex-shrink-0"><i className="fas fa-map-marker-alt"></i></div>
+                  <div className="w-11 h-11 bg-orange-50 rounded-xl flex items-center justify-center text-orange-500 flex-shrink-0"><i className="fas fa-map-marker-alt"></i></div>
                   <div>
                     <p className="font-semibold text-slate-900 text-sm">Studio Address</p>
                     <p className="text-slate-600">Khasra No - 1727, Near Power House<br />Malakhera, Alwar, Rajasthan - 301001</p>
@@ -739,11 +739,11 @@ export default function HomePage() {
           </div>
           <div className="grid md:grid-cols-4 gap-10 mb-16">
             <div className="md:col-span-2">
-              <a href="#" className="text-2xl font-bold text-white tracking-tight mb-4 inline-block">Dinja<span className="text-sky-400">.</span>Studio</a>
+              <a href="#" className="inline-block mb-4"><img src="/logo.png" alt="Dinja Studio" className="h-12 w-auto brightness-0 invert" /></a>
               <p className="text-slate-400 leading-relaxed max-w-sm mb-6">Professional video production and photography studio based in Alwar, Rajasthan. Creating visuals that connect, engage, and inspire.</p>
               <div className="flex gap-3">
                 {['fab fa-instagram', 'fab fa-youtube', 'fab fa-facebook', 'fab fa-linkedin'].map((icon) => (
-                  <a key={icon} href="#" className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center text-slate-400 hover:bg-sky-500 hover:text-white transition">
+                  <a key={icon} href="#" className="w-10 h-10 bg-slate-800 rounded-xl flex items-center justify-center text-slate-400 hover:bg-orange-500 hover:text-white transition">
                     <i className={icon}></i>
                   </a>
                 ))}
@@ -752,18 +752,18 @@ export default function HomePage() {
             <div>
               <h4 className="text-white font-semibold mb-5 text-sm uppercase tracking-wide">Explore</h4>
               <ul className="space-y-3">
-                <li><a href="#about" className="text-slate-400 hover:text-sky-400 transition text-sm">About Us</a></li>
-                <li><a href="#services" className="text-slate-400 hover:text-sky-400 transition text-sm">Services</a></li>
-                <li><a href="#work" className="text-slate-400 hover:text-sky-400 transition text-sm">Portfolio</a></li>
-                <li><a href="#contact" className="text-slate-400 hover:text-sky-400 transition text-sm">Contact</a></li>
+                <li><a href="#about" className="text-slate-400 hover:text-orange-400 transition text-sm">About Us</a></li>
+                <li><a href="#services" className="text-slate-400 hover:text-orange-400 transition text-sm">Services</a></li>
+                <li><a href="#work" className="text-slate-400 hover:text-orange-400 transition text-sm">Portfolio</a></li>
+                <li><a href="#contact" className="text-slate-400 hover:text-orange-400 transition text-sm">Contact</a></li>
               </ul>
             </div>
             <div>
               <h4 className="text-white font-semibold mb-5 text-sm uppercase tracking-wide">Get in Touch</h4>
               <ul className="space-y-3 text-sm text-slate-400">
-                <li className="flex items-start gap-3"><i className="fas fa-phone text-sky-400 mt-0.5 text-xs"></i> +91 75976 76766</li>
-                <li className="flex items-start gap-3"><i className="fas fa-envelope text-sky-400 mt-0.5 text-xs"></i> dinesh@dinja.studio</li>
-                <li className="flex items-start gap-3"><i className="fas fa-map-marker-alt text-sky-400 mt-0.5 text-xs"></i> Khasra No - 1727, Near Power House, Malakhera, Alwar-301001</li>
+                <li className="flex items-start gap-3"><i className="fas fa-phone text-orange-400 mt-0.5 text-xs"></i> +91 75976 76766</li>
+                <li className="flex items-start gap-3"><i className="fas fa-envelope text-orange-400 mt-0.5 text-xs"></i> dinesh@dinja.studio</li>
+                <li className="flex items-start gap-3"><i className="fas fa-map-marker-alt text-orange-400 mt-0.5 text-xs"></i> Khasra No - 1727, Near Power House, Malakhera, Alwar-301001</li>
               </ul>
               <a href="https://wa.me/917597676766" target="_blank" className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition text-sm font-medium mt-5" rel="noopener noreferrer">
                 <i className="fab fa-whatsapp"></i> Chat on WhatsApp

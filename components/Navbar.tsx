@@ -12,8 +12,11 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const linkClass =
-    'text-sm font-medium text-slate-600 hover:text-slate-900 transition';
+  const linkClass = `text-sm font-medium transition ${
+    scrolled
+      ? 'text-slate-700 hover:text-slate-900'
+      : 'text-white/90 hover:text-white drop-shadow'
+  }`;
 
   return (
     <>
@@ -24,13 +27,14 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
-          <a
-            href="#"
-            className={`logo-text text-2xl font-bold tracking-tight transition-colors duration-500 ${
-              scrolled ? 'text-slate-900' : 'text-white'
-            }`}
-          >
-            Dinja<span className="text-sky-400">.</span>Studio
+          <a href="#" className="flex items-center gap-2">
+            <img
+              src="/logo.png"
+              alt="Dinja Studio"
+              className={`h-10 w-auto transition-all duration-500 ${
+                scrolled ? '' : 'brightness-0 invert'
+              }`}
+            />
           </a>
           <div className="hidden md:flex items-center gap-8">
             <a href="#about" className={linkClass}>About</a>
@@ -42,7 +46,7 @@ export default function Navbar() {
             </a>
           </div>
           <div
-            className={`hamburger md:hidden ${menuOpen ? 'active' : ''}`}
+            className={`hamburger md:hidden ${menuOpen ? 'active' : ''} ${scrolled ? '' : 'hamburger-light'}`}
             id="burger"
             onClick={() => setMenuOpen((o) => !o)}
           >
